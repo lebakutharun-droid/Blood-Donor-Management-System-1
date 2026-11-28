@@ -1,0 +1,3 @@
+The Blood Donor Management System is a computer-based application designed to store, manage, and retrieve blood donor information efficiently. The system allows users to register donors, maintain their contact details, search for donors based on blood groups, and access donor information whenever required.
+
+The main purpose of this project is to simplify the process of finding suitable blood donors during emergencies. It reduces manual record-keeping, saves time, and helps maintain donor information in an organized manner. The system provides a simple and user-friendly interface for managing donor records.
